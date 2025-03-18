@@ -4,6 +4,8 @@
 
 ![Image](https://github.com/user-attachments/assets/cda3fb26-2251-4cf5-b9f7-caf2de20dfc1)
 
+Image Source: https://ieeexplore-ieee-org.libproxy1.nus.edu.sg/document/9514052
+
 Generator, G
 * Goal: Captures the potential distribution of real data samples and generate new data samples (fake data).
 * Input: Random noise.

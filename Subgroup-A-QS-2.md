@@ -9,3 +9,4 @@ To extract information from customer reviews (text) and analyze what product fac
 4. Business Impact: Clearly describe the business relevance of your insight and provide actionable recommendations
    
 
+*WHY AND HOW THE ANALYSIS ANSWERS THE BUSINESS PRB, INSIGHT SHLD BE ACTIONABLE -- SO WHAT? WHAT CAN BUSINESS DO WITH THIS INFO?CONNECT ANALYSIS TO REAL-WORLD BUSINESS APPLICAITONS*

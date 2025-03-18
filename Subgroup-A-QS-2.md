@@ -1,6 +1,11 @@
 # Factors influence user satisfaction
-1. State the business question
-  To extract information from customer reviews (text) and analyze what product factors contribute to customer satisfaction, we consider two approaches: TF-IDF and NER. 
-2. Data and Analysis
-3. Key insight
-4. Business impact
+1. Business question: What factors influence user satisfaction during the product customization process?
+2. Data and Analysis: Briefly explain how you used data to answer the question. Focus on key variables and insights derived from the data.
+ 
+To extract information from customer reviews (text) and analyze what product factors contribute to customer satisfaction, we consider two approaches: TF-IDF and NER.
+
+3. Key Insight: Summarize the main finding that answers the question.
+
+4. Business Impact: Clearly describe the business relevance of your insight and provide actionable recommendations
+   
+

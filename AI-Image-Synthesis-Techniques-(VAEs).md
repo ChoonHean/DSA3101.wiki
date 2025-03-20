@@ -22,4 +22,6 @@ As an extension of the autoencoders, VAEs are capable of generating **variants o
 * The first term (_Reconstruction Loss_) is the negative log-likelihood for the decoder. It sums up the expected probabilities of obtaining the input vector given the latent vector z
 * The second terms (_Regularization Term_) is Kullback-Leibler (KL) Divergence. This term would encourage the model to generate the latent vector z that follows the prior distribution p(z). In this case p(z) ~ N(0,1). The regularization term helps to ensure the model do not simply replicate the original picture while ensuring the model correctly classifies the data according to its label in the latent space(Original picture).  
 
-
+References:
+1. https://medium.com/@judyyes10/generate-images-using-variational-autoencoder-vae-4d429d9bdb5
+2. https://mbernste.github.io/posts/vae/

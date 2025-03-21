@@ -43,6 +43,7 @@ Optimization
 
 References:
 http://ieeexplore-ieee-org.libproxy1.nus.edu.sg/document/9514052 
+
 https://www.researchgate.net/publication/381416905_Image_Processing_and_Optimization_Using_Deep_Learning-Based_Generative_Adversarial_Networks_GANs 
 
 

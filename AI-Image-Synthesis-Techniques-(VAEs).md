@@ -48,6 +48,18 @@ Stable diffusion model is a generative artificial intelligence model that produc
 
 The above stable diffusion model can also be applied to image to image generation by passing a text prompt and an initial image to condition the generation of new images. The *StableDiffusionImg2ImgPipleine* can be used for this. The *StableDiffusionImg2ImgPipeline* will process the initial image in the latent space and adjust it based on the features described in the prompt. It will modify parts of the image while trying to maintain the structural integrity and main features of the original image. This makes stable diffusion suitable for product customization as businesses can use this to modify product images according to each customers' preferences. 
 
+**Advantages :**
+* Able to generate images that are high in resolution and highly detailed even from low quality inputs 
+* Able to capture the detailed textures, lighting and other realistic aspects of the input image 
+* Saves time as companies do not have to do the customisation of the images themselves 
+* Can be used to enhance specific features in an image, such as colours, textures and more making it very useful for customer customisation of products 
+
+**Limitations :** 
+* Computationally intensive and time-consuming, especially when the input images are large 
+* Not suitable for some image editing tasks like removing an unwanted element from the image, resulting in a customisation limitation 
+* May not be suitable for all types of images, such as low-contrast or noisy images
+
+
 References : 
 1. https://medium.com/@onkarmishra/stable-diffusion-explained-1f101284484d
 2. https://huggingface.co/docs/diffusers/en/api/pipelines/stable_diffusion/img2img

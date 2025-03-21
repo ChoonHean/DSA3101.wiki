@@ -58,7 +58,7 @@ The above stable diffusion model can also be applied to image to image generatio
 * Computationally intensive and time-consuming, especially when the input images are large 
 * Not suitable for some image editing tasks like removing an unwanted element from the image, resulting in a customisation limitation 
 * May not be suitable for all types of images, such as low-contrast or noisy images
-
+* Might struggle with understanding very ambiguous or high abstract prompts resulting in incorrect images being generated 
 
 References : 
 1. https://medium.com/@onkarmishra/stable-diffusion-explained-1f101284484d

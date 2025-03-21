@@ -1,0 +1,1 @@
+Stable diffusion model is a generative artificial intelligence model that produces unique photorealistic images from text and image prompts. 

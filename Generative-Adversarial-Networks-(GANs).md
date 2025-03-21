@@ -41,6 +41,8 @@ Optimization
 | Can be trained on a variety of data types      | Training instability     |  
 | Unsupervised learning | Limited control over the features      |   
 
-
+References:
+http://ieeexplore-ieee-org.libproxy1.nus.edu.sg/document/9514052 
+https://www.researchgate.net/publication/381416905_Image_Processing_and_Optimization_Using_Deep_Learning-Based_Generative_Adversarial_Networks_GANs 
 
 

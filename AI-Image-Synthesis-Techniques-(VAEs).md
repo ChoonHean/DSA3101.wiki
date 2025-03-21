@@ -25,3 +25,5 @@ As an extension of the autoencoders, VAEs are capable of generating **variants o
 References:
 1. https://medium.com/@judyyes10/generate-images-using-variational-autoencoder-vae-4d429d9bdb5
 2. https://mbernste.github.io/posts/vae/
+
+# Stable Diffusion Model 

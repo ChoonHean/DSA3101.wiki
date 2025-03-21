@@ -27,3 +27,30 @@ References:
 2. https://mbernste.github.io/posts/vae/
 
 # Stable Diffusion Model 
+
+Stable diffusion model is a generative artificial intelligence model that produces unique high-quality images from text and image prompts. The model is based on diffusion technology and uses latent space. Diffusion models transform random noise into structured images by reversing the diffusion process. This allows for the model to be run on desktops or laptops equipped with GPUs as it has less processing requirements.
+
+**Process of the Stable Diffusion Model** 
+
+<img width="457" alt="Screenshot 2025-03-21 at 11 36 06 PM" src="https://github.com/user-attachments/assets/1bcdb4aa-7612-43b8-b548-d7f494fa9da2" />
+
+*<p style="text-align:centre;">Figure 3 Stable Diffusion Inference Process</p>*
+
+**Latent Seed :** The process begins with Gaussian noise, which is the initial "seed" used to be transformed into an image and this seed is a random noise pattern which is then used to generate meaningful images
+
+**User Prompt :** A text prompt os then processed by a CLIP text encoder, which is then converted into a vector representation 
+
+**Text-Conditioned Latent U-Net :** This model takes both the noisy latent and the text embeddings, iteratively refining the image by predicting and removing noise in the latent space 
+
+**Scheduler :** The scheduler controls the noise addition and removal process, determining how many steps the diffusion process should run through 
+
+**Variational Autoencoder (VAE) Decoder :** After processing the latent space, the VAE decoder converts the conditioned latent space into a visible, high-resolution image 
+
+The above stable diffusion model can also be applied to image to image generation by passing a text prompt and an initial image to condition the generation of new images. The *StableDiffusionImg2ImgPipleine* can be used for this. The *StableDiffusionImg2ImgPipeline* will process the initial image in the latent space and adjust it based on the features described in the prompt. It will modify parts of the image while trying to maintain the structural integrity and main features of the original image. This makes stable diffusion suitable for product customization as businesses can use this to modify product images according to each customers' preferences. 
+
+References : 
+1. https://medium.com/@onkarmishra/stable-diffusion-explained-1f101284484d
+2. https://huggingface.co/docs/diffusers/en/api/pipelines/stable_diffusion/img2img
+
+
+

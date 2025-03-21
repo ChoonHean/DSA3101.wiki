@@ -1,1 +1,0 @@
-Stable diffusion model - Stable Diffusion is a generative artificial intelligence model that produces unique photorealistic images from text and image prompts. It was originally launched in 2022.

@@ -87,3 +87,4 @@ References:
 1. https://huggingface.co/docs/diffusers/en/using-diffusers/controlnet
 2. https://github.com/lllyasviel/ControlNet
 3. 
+

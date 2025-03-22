@@ -64,6 +64,15 @@ References :
 1. https://medium.com/@onkarmishra/stable-diffusion-explained-1f101284484d
 2. https://huggingface.co/docs/diffusers/en/api/pipelines/stable_diffusion/img2img
 
+
+# Model Choice
+""" Talk about why we choose the diffusion model as the targeted base model for produce customization for the product"""
+
+Mainly revolves around the following point:
+1. Diffusion model are capable of taking in input and the condition to which we could imposed on the original product, making customization feasible
+2. GANs and VAEs are good at generating variants of the picture but not necessarily 
+3. Diffusion model don't fully regenerate the product (by using depth map, line-art, canny image etc) allowing for efficient generation of the model.
+
 # Prototype Model
 Two prototype model has been implemented:
 1. ControlNet
@@ -87,4 +96,9 @@ References:
 1. https://huggingface.co/docs/diffusers/en/using-diffusers/controlnet
 2. https://github.com/lllyasviel/ControlNet
 3. 
+
+# Evaluation Metrics for the quality and realism of the generated image
+Perceptual Quality Metrics (e.g., LPIPS, FID, SSIM) to compare generated images with real ones.
+Human Evaluation: User feedback on realism and appeal.
+Rendering Speed: Measure inference time (important for UX).
 

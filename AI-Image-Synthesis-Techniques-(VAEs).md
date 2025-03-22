@@ -63,3 +63,13 @@ The above stable diffusion model can also be applied to image to image generatio
 References : 
 1. https://medium.com/@onkarmishra/stable-diffusion-explained-1f101284484d
 2. https://huggingface.co/docs/diffusers/en/api/pipelines/stable_diffusion/img2img
+
+# Prototype Model
+Two prototype model has been implemented:
+1. ControlNet
+2. Diffusion Model 
+
+
+References: 
+1. https://huggingface.co/docs/diffusers/en/using-diffusers/controlnet
+2.

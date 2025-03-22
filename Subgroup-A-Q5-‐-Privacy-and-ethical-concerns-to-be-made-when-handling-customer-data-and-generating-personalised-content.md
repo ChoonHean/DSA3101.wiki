@@ -18,4 +18,18 @@ The AI model may subtly encourage customers towards certain customizations based
 
 The company can obtain explicit consent from customers before collecting any personal information for the customization process by clearly informing customers what type of data is being collected and how it will be used. The company can also ensure to only collect data that is necessary to fulfil the customization request. 
 
-2. 
+2. Secure Data Handling 
+
+Company can ensure that the customer data is encrypted both in transit and at rest. Additional access controls can also be implemented to ensure that only authorised personnel can access the sensitive information. Lastly, regular data audits can be conducted to identify potential weaknesses in the company's data protection measures and correct them from time to time and also keep up to date with data protection laws. 
+
+3. Bias Detection and Mitigation 
+
+The company can ensure that the AI model trained on diverse datasets that represents a wide range of demographics to minimize bias in product customizations. This can involve collecting data from a broad range of customers. The company can also conduct regular bias audits to evaluate their AI model's outputs. They can even use customer reviews to aid them in this process and improve accordingly.
+
+4. Increased User Control in the AI Decision Making Process
+
+Company can design the customization process such that the customers have the ability to control and modify the AI-generated customizations. The AI customizations would be recommendations and the final say should still be in the customer's hands. This will ensure that customization process is fair and according to the customer's preference. 
+
+5. Transparency in Customization Process 
+
+Company should provide customers with visibility into the data and algorithms that are driving the product recommendations. This will help ensure the customers do not feel manipulated into making decisions they did not intend to. 

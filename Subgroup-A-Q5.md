@@ -1,1 +1,0 @@
-**Privacy and ethical concerns to be made when handling customer data and generating personalised content**

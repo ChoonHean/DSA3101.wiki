@@ -69,7 +69,21 @@ Two prototype model has been implemented:
 1. ControlNet
 2. Diffusion Model 
 
+## ControlNet
+![image](https://github.com/user-attachments/assets/e946dedc-ff56-436b-96d0-4a8fbc8edd80)
+*<p style="text-align:centre;">Figure 4 Basic ControlNet Unit</p>*
+ControlNet is a derivative of the diffusion model. It enhances the diffusion model feature by allowing extra conditions to be imposed while generating images. Figure 4 shows the additional architecture ControlNet added on to the original diffusion model. It has the following features:
+* The neural network block is referred to as the full diffusion model. The model weights will remain constant (locked) to preserve the original model function throughout the inference process.
+* The neural network block is then replicated and added to the base model as a trainable copy. It's the change of weights in this block that allows the ControlNet to shape the diffusion model.
+* Zero Convolution here refers to the 1*1 convolution with both weight and bias initialized as 0, which is an element-wise transformation to the matrix.
+* The zero convolution will be tuned as the model denoising process progress to adjust the effect of trainable weights
+
+![image](https://github.com/user-attachments/assets/f9a487d1-9316-4509-8e21-871d887d15f1)
+*<p style="text-align:centre;">Figure 5 Full ControlNet Architecture</p>*
+
+
 
 References: 
 1. https://huggingface.co/docs/diffusers/en/using-diffusers/controlnet
-2.
+2.https://github.com/lllyasviel/ControlNet
+3. 

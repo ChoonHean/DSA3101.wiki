@@ -85,5 +85,5 @@ ControlNet is a derivative of the diffusion model. It enhances the diffusion mod
 
 References: 
 1. https://huggingface.co/docs/diffusers/en/using-diffusers/controlnet
-2.https://github.com/lllyasviel/ControlNet
+2. https://github.com/lllyasviel/ControlNet
 3. 

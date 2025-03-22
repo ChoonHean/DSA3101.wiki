@@ -38,7 +38,7 @@ Stable diffusion model is a generative artificial intelligence model that produc
 
 **Latent Seed :** The process begins with Gaussian noise, which is the initial "seed" used to be transformed into an image and this seed is a random noise pattern which is then used to generate meaningful images
 
-**User Prompt :** A text prompt os then processed by a CLIP text encoder, which is then converted into a vector representation 
+**User Prompt :** A text prompt is then processed by a CLIP text encoder, which is then converted into a vector representation 
 
 **Text-Conditioned Latent U-Net :** This model takes both the noisy latent and the text embeddings, iteratively refining the image by predicting and removing noise in the latent space 
 

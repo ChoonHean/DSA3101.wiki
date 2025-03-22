@@ -11,3 +11,6 @@ To extract information from customer reviews and analyze what product factors co
    
 
 *WHY AND HOW THE ANALYSIS ANSWERS THE BUSINESS PRB, INSIGHT SHLD BE ACTIONABLE -- SO WHAT? WHAT CAN BUSINESS DO WITH THIS INFO?CONNECT ANALYSIS TO REAL-WORLD BUSINESS APPLICAITONS*
+
+
+Maybe can consider doing some online research from some news article about shopee/ amazon / lazada regarding what are the key factors from the conventional e-commerce platform and how it could apply in the AI-driven platform. Metrics and stragegies.

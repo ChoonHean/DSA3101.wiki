@@ -33,3 +33,6 @@ Company can design the customization process such that the customers have the ab
 5. Transparency in Customization Process 
 
 Company should provide customers with visibility into the data and algorithms that are driving the product recommendations. This will help ensure the customers do not feel manipulated into making decisions they did not intend to. 
+
+
+

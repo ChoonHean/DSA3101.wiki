@@ -1,3 +1,14 @@
+# How can we develop an AI model to generate realistic product images based on user customization choices? 
+
+**Data and Analysis:**
+Have a brief description on each of the model and its advantage. The justify why is that particular model is the best
+
+Key Insight:
+
+Business Impact:
+
+
+
 # VAEs Architecture
 
 ![image](https://github.com/user-attachments/assets/fb0779c9-d89d-4d2c-b26b-f91c785c8663)
@@ -103,10 +114,3 @@ Human Evaluation: User feedback on realism and appeal.
 Rendering Speed: Measure inference time (important for UX).
 
 
-Business Question:
-
-Data and Analysis: Have a brief description on each of the model and its advantage. The justify why is that particular model is the best
-
-Key Insight:
-
-Business Impact:

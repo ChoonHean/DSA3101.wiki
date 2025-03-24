@@ -1,8 +1,30 @@
-# Potential Technical and usability challenges
-1. During customization of the image, the user might upload some design of what they like to be printed on top of the product they wanted customized. In that case, if the design came from the buyer, how should we protect the intelligence product of the user? Potential solution: Ask the user if the design is the IP to the user before allowing for customization. If it's, how can I find a way that the design wouldn't be leaked outside to other customers. Should I destroy the image immediately from the database once the product is shipped out, or any other safe way to store the design for future usage. 
+## Potential Technical and Usability Challenges
 
-Again if the the design being uploaded by the buyer, if it belongs to someone IP, how can we filter it to avoid copyright issues. 
+As we enable users to customize products using uploaded designs or text prompts, several technical and ethical challenges arise:
 
-2. What if someone spam customizing the platform, causing the server to be down? Should there be a limitation to the usage of AI drive e-commerce considering the current technology 
+### 1. **Intellectual Property (IP) Protection**
+Users may upload original artwork or designs to be printed on customized products. To safeguard their intellectual property:
+- Prompt users to declare if the uploaded design is their own IP.
+- If confirmed, implement secure storage practices such as encryption and access control.
+- Consider auto-deleting the uploaded design after the product has been manufactured and delivered to prevent unauthorized access.
+- Alternatively, offer users the option to save their design securely for future reuse.
 
-3. How do we filter out some obscene image to be printed in the customized product, or we could allow it? 
+### 2. **Copyright Infringement**
+There is a risk of users uploading copyrighted materials they do not own:
+- Use AI-based content recognition or watermark detection tools to scan and flag potentially copyrighted uploads.
+- Include clear terms of service stating that users are responsible for the content they upload.
+- Add a manual or semi-automated review process for suspicious uploads, if feasible.
+
+### 3. **System Abuse and Server Load**
+The platform may be vulnerable to misuse, such as excessive or spammy customization requests that strain server resources:
+- Implement rate limiting or CAPTCHA to prevent bot attacks and abuse.
+- Monitor API usage and throttle access when abnormal usage patterns are detected.
+- Optionally, require account creation or usage quotas to manage demand sustainably.
+
+### 4. **Obscene or Offensive Content**
+Users may attempt to upload or generate inappropriate or offensive content for customization:
+- Integrate AI-based moderation tools to detect and filter obscene or harmful images or language.
+- Provide clear community guidelines and flagging mechanisms.
+- Decide whether to block such content entirely or allow it with clear disclaimers (depending on your platform’s values and policies).
+
+Addressing these challenges will be critical to ensure the platform remains secure, legally compliant, and enjoyable for all users.

@@ -3,11 +3,11 @@ Data and Analysis: To determine the key factors affecting user satisfaction duri
 
 (Briefly explain how you used data to answer the question. Focus on key variables and insights derived from the data.)
 
-Key Insight: The analysis revealed that product quality, shipping experience, customer service responsiveness, price fairness, and perceived value are the primary drivers of customer satisfaction in product customization. 
+Key Insight: The analysis revealed that product quality, shipping experience, customer service responsiveness, price fairness, and perceived value are the primary drivers of customer satisfaction in product customization. Almost all customers' primary concern is the the quality of the product. Another significant concern is on the service provided by the platform, interpreted as how intuitive is the commerce interface.
 
  (Summarize the main finding that answers the question.)
 
-Business Impact: To enhance customer satisfaction and retention, businesses could implement quality control checkpoints in the customization process to minimize defects, provide transparent shipping timelines and invest in faster fulfillment for orders, and introduce AI chatbots to address common customization-related inquiries.
+Business Impact: To enhance customer satisfaction and retention, businesses could implement quality control checkpoints in the customization process to minimize defects, provide transparent shipping timelines and invest in faster fulfillment for orders, and introduce AI chatbots to address common customization-related inquiries. Interfaces should also be intuitive, giving accurate depictions of the product.
 
 (Clearly describe the business relevance of your insight and provide actionable recommendations)
    

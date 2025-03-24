@@ -1,6 +1,7 @@
-# Business Question 5 : What privacy and ethical considerations should be made when handling customer data and generating personalized content?
+What privacy and ethical considerations should be made when handling customer data and generating personalized content?**
 
-# Data and Analysis : We analysed the AI model and identified potential biases that could arise including demographic bias and socioeconomic bias. 
+# Data and Analysis : 
+We analysed the AI model and identified potential biases that could arise including demographic bias and socioeconomic bias. 
 
 # Key Insight : 
 

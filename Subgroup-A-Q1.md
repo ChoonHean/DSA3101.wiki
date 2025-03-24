@@ -4,9 +4,10 @@
 VAEs generate diverse image outputs but lack the ability to make precise modifications, while GANs produce realistic and detailed images yet risk altering essential features and structure of the product image. Stable diffusion is effective at precise, prompt-driven modifications maintaining original product structure and details, Thus, stable diffusion is ideal for AI-driven, real-time product customization on e-commerce platforms. (58 words) 
 
 **Key insight:**
+(outline the prototype model and evaluate the quality) 
 
 **Business Impact:**
-
+(a one liner of how its relevant to the e-commerce business) 
 
 
 # VAEs Architecture

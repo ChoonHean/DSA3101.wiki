@@ -2,7 +2,7 @@
 
 **Data and Analysis:**
 Have a brief description on each of the model and its advantage. The justify why is that particular model is the best
-The Variational Autoencoders (VAEs) are generative models that map input data to a latent distribution rather than a fixed point and are thus effective at generating diverse outputs of images. The Generative Adversial Networks (GANs) 
+The Variational Autoencoders (VAEs) are generative models that map input data to a latent distribution rather than a fixed point and are thus effective at generating diverse outputs of images. The Generative Adversial Networks (GANs) consist of two networks called the generator and discriminator which creates realistic outputs and evaluates its authenticity respectively. Thus, it is excellent in producing sharp, detailed images. Stable Diffusion generates images by iteratively removing noise from an initial random input.
 
 Key Insight:
 

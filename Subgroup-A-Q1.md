@@ -8,7 +8,7 @@ VAEs generate diverse image outputs but lack the ability to make precise modific
 
 outline of prototype mode - 
 
-On average, the model generates an image in 7-9 seconds. CLIP evaluation scores logo/design customisations at 32.4 versus 27.5 for colour, size, material and text. The model also scores an average LPIPS distance of 0.238 indicating minimal modification of the original product image. In summary, the model is fast, performs better at colour customisations and maintains the underlying product structure. (64 words) 
+On average, the model generates an image in 7-9 seconds. CLIP evaluation scores logo/design customisations at 32.4 versus 27.5 for colour, size, material and text. The model also scores an average LPIPS distance of 0.238 indicating minimal modification of the original product image. In summary, the model is fast, performs best at logo customisations and maintains the original product structure. (64 words) 
 
 
 **Business Impact:**

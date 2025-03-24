@@ -1,13 +1,14 @@
-# Factors influence user satisfaction
-1. Business question: What factors influence user satisfaction during the product customization process?
-2. Data and Analysis: Briefly explain how you used data to answer the question. Focus on key variables and insights derived from the data.
- 
-To extract information from customer reviews and analyze what product factors contribute to customer satisfaction, we consider
+# What factors influence user satisfaction during the product customization process?
+Data and Analysis: To determine the key factors affecting user satisfaction during the product customization process, we used zero-shot classification to categorize customer reviews into relevant themes. This allowed us to extract insights without the need for pre-labeled training data. 
 
-3. Key Insight: Summarize the main finding that answers the question.
+(Briefly explain how you used data to answer the question. Focus on key variables and insights derived from the data.)
 
-  
-4. Business Impact: Clearly describe the business relevance of your insight and provide actionable recommendations
+Key Insight: The analysis revealed that product quality, shipping experience, customer service responsiveness, price fairness, and perceived value are the primary drivers of customer satisfaction in product customization. 
+ (Summarize the main finding that answers the question.)
+
+Business Impact: To enhance customer satisfaction and retention, businesses could implement quality control checkpoints in the customization process to minimize defects, provide transparent shipping timelines and invest in faster fulfillment for orders, and introduce AI chatbots to address common customization-related inquiries.
+
+(Clearly describe the business relevance of your insight and provide actionable recommendations)
    
 
 *WHY AND HOW THE ANALYSIS ANSWERS THE BUSINESS PRB, INSIGHT SHLD BE ACTIONABLE -- SO WHAT? WHAT CAN BUSINESS DO WITH THIS INFO?CONNECT ANALYSIS TO REAL-WORLD BUSINESS APPLICAITONS*

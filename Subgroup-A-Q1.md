@@ -3,9 +3,13 @@
 **Data and Analysis:**
 The Variational Autoencoders (VAEs) are generative models that map input data to a latent distribution rather than a fixed point and are thus effective at generating diverse outputs of images. The Generative Adversial Networks (GANs) consist of two networks called the generator and discriminator which creates realistic outputs and evaluates its authenticity respectively. Thus, it is excellent in producing sharp, detailed images. Stable Diffusion (SD) generates images by iteratively removing noise from an initial random input. Thus, it is effective at conditioned image generation, especially with detailed textual prompts. For an e-commerce platform focused using AI for real-time customization and visualization of products, we would choose to use the SD model as unlike VAEs SD provides precise modifications based on customer prompts. Moreover, SD is able to retain essential features and structure of the original product image unlike GANS which often regenerates entire images and may alter critical product aspects.  
 
-Key Insight:
+-- shortening above-- 
 
-Business Impact:
+VAEs generate diverse image outputs but lack the ability to make precise modifications, while GANs produce realistic and detailed images yet risk altering essential features and structure of the product image. Stable diffusion is effective at precise, prompt-driven modifications maintaining original product structure and details, Thus, stable diffusion is ideal for AI-driven, real-time product customization on e-commerce platforms. (58 words) 
+
+**Key insight:**
+
+**Business Impact:**
 
 
 

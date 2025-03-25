@@ -1,3 +1,4 @@
+## What inventory management strategies will optimize stock levels and minimize costs?
 **Data and Analysis:** We developed an inventory optimization algorithm that uses the predicted demand from the demand forecasting model as inputs and outputs the Reorder Point (ROP), which marks the critical level, and the Economic Order Quantity (EOQ), which determines the optimal reorder quantity. To evaluate its effectiveness, we simulated different demand scenarios: low, high, and fluctuating, and compared the results against a naive baseline model with fixed ROP and fixed EOQ, using performance metrics like unmet demand, stockout rate, service level, average holding cost, and total ordering cost.
 
 **Key Insight:** Our algorithm consistently outperformed the baseline model across all scenarios. It led to lower stockout rates while minimizing costs. The model’s flexibility also made it more resilient to demand fluctuations.

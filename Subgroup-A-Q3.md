@@ -1,7 +1,7 @@
 # Business Question 3: How can the user interface (UI) be optimized for an intuitive and enjoyable customization experience?
 
 **Data and analysis:** 
-We aim to minimize friction, providing clear interaction points, and supporting creativity. User flows were mapped to ensure intuitive transitions—from selecting a product to customizing it with natural language, colour selection, and image upload. 
+We aim to minimize friction, providing clear interaction points, and supporting creativity. 
 
 Several key metrics can be employed to evaluate customer satisfaction for UI optimisation. They are:
 1. **Task Completion Rate** (% of users who completed the customization)

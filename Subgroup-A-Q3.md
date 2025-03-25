@@ -1,4 +1,4 @@
-# Optimizing UI for AI-Powered Product Customization
+# How can the user interface (UI) be optimized for an intuitive and enjoyable customization experience?
 
 Data and analysis: We reviewed our finalized Figma designs alongside industry UI patterns in AI-driven customization tools. Design choices focused on minimizing friction, providing clear interaction points, and supporting creativity. User flows were mapped to ensure intuitive transitions—from selecting a product to customizing it with natural language, color selection, and image upload. Inspiration elements like “Trending Customizations” were included to guide less confident users.
 

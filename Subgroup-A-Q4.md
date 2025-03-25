@@ -1,26 +1,6 @@
-## Potential Technical and Usability Challenges
+# What are the potential challenges in implementing a real-time AI-powered customization platform?
+Data and analysis: We analyzed user behaviors and failure points in similar tools involving AI prompts and image uploads. Key issues include inappropriate or copyrighted user inputs, IP protection for user-generated content, system abuse through repeated requests, and mismatch between AI output and user expectations. User satisfaction drops when outputs don’t align with intent or when users feel their designs aren’t safely handled.    
 
-As users customize products via natural language input, several key challenges need to be addressed:
-
-### 1. **Prompt Moderation**
-Users may enter inappropriate, harmful, or offensive text prompts.
-- Use AI moderation tools to detect and block unsafe language.
-- Set clear usage guidelines and allow users to report problematic results.
-
-### 2. **Copyright and IP Issues**
-Users might request customizations that involve copyrighted or trademarked content.
-- Include disclaimers that users are responsible for prompt content.
-- Consider flagging known brand names or copyrighted terms.
-
-### 3. **System Abuse**
-Open-ended prompts can lead to excessive or spammy AI requests.
-- Implement rate limiting and basic bot protection (e.g., CAPTCHA).
-- Monitor for unusual activity and enforce usage limits where necessary.
-
-### 4. **Result Accuracy and Satisfaction**
-AI interpretations of prompts may not always meet user expectations.
-- Offer example prompts and suggestions to guide inputs.
-- Allow users to refine or retry prompts for better results.
-
-Handling these challenges effectively will ensure a safe, scalable, and satisfying customization experience.
-
+Key insight: The major challenges are: (1) prompt and image moderation, (2) copyright/IP concerns—both protecting users’ original designs and avoiding third-party IP violations, (3) system abuse that could strain server performance, and (4) ensuring user satisfaction with AI interpretations. Proactive checks, user declarations, rate limiting, and design lifecycle policies are essential.    
+    
+Business impact: A well-handled customization interface will boost engagement, reduce drop-offs, and improve conversion rates for custom products.

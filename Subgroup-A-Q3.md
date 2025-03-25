@@ -1,9 +1,9 @@
 # Business Question 3: How can the user interface (UI) be optimized for an intuitive and enjoyable customization experience?
 
 **Data and analysis:** 
-We reviewed our finalized Figma designs alongside industry UI patterns in AI-driven customization tools. Design choices focused on minimizing friction, providing clear interaction points, and supporting creativity. User flows were mapped to ensure intuitive transitions—from selecting a product to customizing it with natural language, colour selection, and image upload. Inspiration elements like “Trending Customizations” were included to guide less confident users.
+We aim to minimize friction, providing clear interaction points, and supporting creativity. User flows were mapped to ensure intuitive transitions—from selecting a product to customizing it with natural language, colour selection, and image upload. Inspiration elements like “Trending Customizations” were included to guide less confident users.
 
-Several key metrics can be employed to evaluate customer satisfaction. They are:
+Several key metrics can be employed to evaluate customer satisfaction for UI optimisation. They are:
 1. **Task Completion Rate** (% of users who completed the customization)
 2. **Click Heatmaps** (Where users are interacting the most)
 3. **Conversion Rate** (% of users who order the product after customization)
@@ -15,8 +15,6 @@ These metrics can generally be classified into 2 data collection methods, i.e. *
 
 **Key insight:** 
 Users prefer a familiar, conversational flow paired with clear visuals. Features like natural language prompts, a color picker, image upload, and transparent pricing—combined with examples and real-time previews—create a smooth and engaging customization journey.
-
-For website analytics:
 
 Use A/B testing to prioritize design choices. Higher frequency interaction and task completion rate generally corresponds to user preference. Try Hotjar for heatmap visualisation.
 

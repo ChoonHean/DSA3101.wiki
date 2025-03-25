@@ -1,6 +1,6 @@
 # Business Question 3: How can the user interface (UI) be optimized for an intuitive and enjoyable customization experience?
 
-- **Data and analysis:** 
+**Data and analysis:** 
 We reviewed our finalized Figma designs alongside industry UI patterns in AI-driven customization tools. Design choices focused on minimizing friction, providing clear interaction points, and supporting creativity. User flows were mapped to ensure intuitive transitions—from selecting a product to customizing it with natural language, colour selection, and image upload. Inspiration elements like “Trending Customizations” were included to guide less confident users.
 
 Several key metrics can be employed to evaluate customer satisfaction. They are:
@@ -13,7 +13,7 @@ Several key metrics can be employed to evaluate customer satisfaction. They are:
 
 These metrics can generally be classified into 2 data collection methods, i.e. **Website Analytics** (1-4) and **Surveys** (5&6).
 
-- **Key insight:** 
+**Key insight:** 
 Users prefer a familiar, conversational flow paired with clear visuals. Features like natural language prompts, a color picker, image upload, and transparent pricing—combined with examples and real-time previews—create a smooth and engaging customization journey.
 
 For website analytics:
@@ -26,7 +26,7 @@ As such, an UI draft is created ready for testing.
 <img width="279" alt="image" src="https://github.com/user-attachments/assets/f07e08c7-79b1-4d83-8b2a-bb2374998cab" />
 
 
-- **Business Impact:**
+**Business Impact:**
 A clean, guided UI improves satisfaction, encourages engagement, and boosts conversions.
 
 Provide an efficient user feedback portal and systematic data collection method to develop a user-centric interface. This would create a sustainable business model that adapts to the general public preference.

@@ -1,6 +1,6 @@
 ### How can we implement a dynamic pricing model for customized products?
 
-**Data and analysis:** The dynamic pricing model first uses a Bayesian model to calculate the optimal additional price for customized products by balancing higher profit against the decreasing purchase due to higher price factoring in customization complexity and additional material costs. Once this optimal base price is found, the second step applies dynamic adjustments based on real-world factors: seasonal demand trends and competitor pricing.
+**Data and analysis:** The dynamic pricing model employs a Bayesian approachto determine the optimal additional price for customized products. It strategically maximizes profit by balancing higher prices with potential reduction in demand, while factoring in customization complexity and material costs. Once this optimal base price is found, the second step applies dynamic adjustments to the price based on real-world factors: seasonal demand trends and competitor pricing.
 
 **Key insight:** Our algorithm enables merchants to remain agile, allowing them to adjust pricing quickly and effectively in response to changing demand patterns and competitor movements.
 

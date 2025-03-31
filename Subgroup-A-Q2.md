@@ -1,6 +1,8 @@
 # What factors influence user satisfaction during the product customization process?
-**Data and Analysis:** To determine the key factors affecting user satisfaction during the product customization process, we used zero-shot classification to categorize customer reviews into relevant themes. This allowed us to extract insights without the need for pre-labeled training data. 
+**Data and Analysis:** We used zero-shot classification to categorize customer reviews into relevant themes. This allowed us to extract insights without the need for pre-labeled training data.
 
-**Key Insight:** The analysis revealed that product quality, shipping experience, customer service responsiveness, price fairness, and perceived value are the primary drivers of customer satisfaction in product customization. Almost all customers' primary concern is the the quality of the product. Another significant concern is on the service provided by the platform, interpreted as how intuitive is the commerce interface.
+**Key Insight:** The analysis revealed that product quality, shipping experience, customer service responsiveness, price fairness, and perceived value are the primary drivers of customer satisfaction in product customization. Product quality is the top concern, followed by the intuitiveness of the commerce interface.
 
-**Business Impact:** To enhance customer satisfaction and retention, businesses could implement quality control checkpoints in the customization process to minimize defects, provide transparent shipping timelines and invest in faster fulfillment for orders, and introduce AI chatbots to address common customization-related inquiries. Interfaces should also be intuitive, giving accurate depictions of the product.
+Besides, research highlights the importance of optimal customization options and a fair optimization process, with satisfaction also influenced by customer and product characteristics.
+
+**Business Impact:** Businesses should focus on implementing quality control measures. Depending on users' profiles, businesses should tailor platforms and choice boards, ensuring ease of use, flexibility, and accurate information without overwhelming customers. They should also provide transparent shipping timelines, faster fulfillment, and AI chatbots for efficient support.
